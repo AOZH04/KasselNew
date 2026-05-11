@@ -11,15 +11,15 @@
 /* ─── MOBILE MENU ──────────────────────────────────────── */
 (function () {
   const burger = document.getElementById('burger');
-  const menu   = document.getElementById('mobileMenu');
+  const nav    = document.getElementById('nav');
   burger.addEventListener('click', () => {
     burger.classList.toggle('open');
-    menu.classList.toggle('open');
+    nav.classList.toggle('open');
   });
-  menu.querySelectorAll('a').forEach(link => {
+  nav.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
       burger.classList.remove('open');
-      menu.classList.remove('open');
+      nav.classList.remove('open');
     });
   });
 })();
@@ -106,24 +106,6 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   });
 })();
 
-/* ─── ROOM FILTER TABS ──────────────────────────────────── */
-(function () {
-  const tabs  = document.querySelectorAll('.tab');
-  const cards = document.querySelectorAll('.room-card');
-
-  tabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      tabs.forEach(t => t.classList.remove('active'));
-      tab.classList.add('active');
-      const filter = tab.dataset.filter;
-
-      cards.forEach(card => {
-        const show = filter === 'all' || card.dataset.cat === filter;
-        card.style.display = show ? '' : 'none';
-      });
-    });
-  });
-})();
 
 /* ─── LIGHTBOX ──────────────────────────────────────────── */
 (function () {
@@ -141,6 +123,8 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
     r4: ['img/r2_3.jpg', 'img/r2_4.jpg', 'img/r2_5.jpg', 'img/r2_6.jpg'],
     r5: ['img/r1_9.jpg', 'img/r1_10.jpg', 'img/r1_11.jpg', 'img/r1_12.jpg'],
     r6: ['img/r2_9.jpg', 'img/r2_10.jpg', 'img/r2_11.jpg', 'img/r2_12.jpg'],
+    r7: ['img/r1_7.jpg', 'img/r1_8.jpg', 'img/r1_13.jpg', 'img/r1_14.jpg'],
+    r8: ['img/r2_7.jpg', 'img/r2_8.jpg', 'img/r2_13.jpg', 'img/r2_14.jpg'],
   };
 
   let images = [];
