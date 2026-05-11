@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гостиница «Кассель» — Ярославль</title>
+  <meta name="description" content="Бутик-отель Кассель в центре Ярославля. Исторический особняк 1908 года, каминный зал, завтраки у камина, бесплатная парковка.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="#" class="header__logo" aria-label="Гостиница Кассель">
+      <svg class="logo-svg" viewBox="0 0 220 54" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="2" width="220" height="0.6" fill="currentColor" opacity="0.35"/>
+        <text x="110" y="37" text-anchor="middle"
+              font-family="Cormorant Garamond, Georgia, serif"
+              font-size="30" font-weight="400" letter-spacing="6"
+              fill="currentColor">КАССЕЛЬ</text>
+        <rect x="0" y="44" width="220" height="0.6" fill="currentColor" opacity="0.35"/>
+        <text x="110" y="53" text-anchor="middle"
+              font-family="Jost, system-ui, sans-serif"
+              font-size="7" font-weight="400" letter-spacing="5"
+              fill="currentColor" opacity="0.65">ЯРОСЛАВЛЬ · С 1908</text>
+      </svg>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#about" class="nav__link">О нас</a>
+      <a href="#rooms" class="nav__link">Номера</a>
+      <a href="#breakfast" class="nav__link">Завтраки</a>
+      <a href="#history" class="nav__link">История</a>
+      <a href="#groups" class="nav__link">Группам</a>
+      <a href="#contacts" class="nav__link">Контакты</a>
+    </nav>
+    <div class="header__right">
+      <a href="tel:+79953001063" class="header__phone">+7 (995) 300-10-63</a>
+      <a href="https://wa.me/79953001063" class="btn btn--gold">Забронировать</a>
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">О нас</a>
+    <a href="#rooms">Номера</a>
+    <a href="#breakfast">Завтраки</a>
+    <a href="#history">История</a>
+    <a href="#groups">Группам</a>
+    <a href="#contacts">Контакты</a>
+    <div class="mobile-menu__contacts">
+      <a href="tel:+79953001063">+7 (995) 300-10-63</a>
+      <a href="tel:+74852320270">+7 (4852) 32-02-70</a>
+      <a href="mailto:kassel.dom@yandex.ru">kassel.dom@yandex.ru</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero__slides" id="heroSlides">
+    <div class="hero__slide active" style="background-image:url('img/banner.jpg')"></div>
+    <div class="hero__slide" style="background-image:url('img/banner1.png')"></div>
+    <div class="hero__slide" style="background-image:url('img/banner2.png')"></div>
+  </div>
+  <div class="hero__veil"></div>
+  <div class="hero__content">
+    <div class="hero__label">Ярославль · с&nbsp;1908&nbsp;года</div>
+    <h1 class="hero__title">Гостиница<br><em>«Кассель»</em></h1>
+    <p class="hero__sub">Для ценителей атмосферного отдыха</p>
+    <div class="hero__actions">
+      <a href="#rooms" class="btn btn--light">Выбрать номер</a>
+      <a href="https://vk.com/kassel_dom" class="btn btn--outline-light" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1.01-1.49-1.145-1.744-1.145-.356 0-.458.102-.458.601v1.575c0 .432-.135.693-1.27.693-1.862 0-3.925-1.127-5.38-3.236C5.01 11.47 4.5 9.576 4.5 9.12c0-.254.102-.491.601-.491h1.744c.449 0 .617.203.779.694.864 2.48 2.318 4.65 2.913 4.65.22 0 .322-.102.322-.66V11.12c-.068-1.185-.695-1.286-.695-1.71 0-.22.18-.44.467-.44h2.745c.382 0 .517.203.517.643v3.388c0 .382.169.517.271.517.22 0 .407-.135.814-.542 1.269-1.422 2.163-3.607 2.163-3.607.118-.254.338-.491.78-.491h1.744c.525 0 .643.271.525.643-.22.999-2.317 3.963-2.317 3.963-.186.305-.254.44 0 .779.186.254.78.779 1.177 1.253.729.848 1.287 1.558 1.44 2.048.17.474-.102.728-.592.728z"/></svg>
+        ВКонтакте
+      </a>
+    </div>
+  </div>
+  <div class="hero__dots" id="heroDots">
+    <button class="hero__dot active" data-idx="0"></button>
+    <button class="hero__dot" data-idx="1"></button>
+    <button class="hero__dot" data-idx="2"></button>
+  </div>
+  <div class="hero__scroll-hint">
+    <span>Листайте</span>
+    <div class="hero__scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+  <div class="container about__inner">
+    <div class="about__text reveal">
+      <span class="label">О нас</span>
+      <h2 class="about__title">Дом,&nbsp;где<br>живёт&nbsp;<em>история</em></h2>
+      <p>Бутик-отель «Кассель» — особняк начала XX века в самом сердце Ярославля. Здание в стиле модерн с резными деревянными деталями, живой каминный зал и атмосфера русско-немецкой дружбы, которой уже больше 30 лет.</p>
+      <ul class="perks">
+        <li class="perks__item">
+          <span class="perks__icon">&#x1F17F;</span>
+          <span>Бесплатная охраняемая парковка</span>
+        </li>
+        <li class="perks__item">
+          <span class="perks__icon">&#x1F4F6;</span>
+          <span>Wi-Fi на всей территории</span>
+        </li>
+        <li class="perks__item">
+          <span class="perks__icon">&#x1F525;</span>
+          <span>Действующий исторический камин</span>
+        </li>
+        <li class="perks__item">
+          <span class="perks__icon">&#x2615;</span>
+          <span>Завтраки у камина</span>
+        </li>
+      </ul>
+      <div class="about__address">
+        <p>г.&nbsp;Ярославль, ул.&nbsp;Советская&nbsp;26/10</p>
+        <a href="tel:+79953001063">+7&nbsp;(995)&nbsp;300-10-63</a>
+      </div>
+    </div>
+    <div class="about__gallery reveal reveal--right">
+      <div class="about__img about__img--a">
+        <img src="img/second1.jpg" alt="Гостиница Кассель снаружи">
+      </div>
+      <div class="about__img about__img--b">
+        <img src="img/second2.jpg" alt="Интерьер">
+      </div>
+      <div class="about__img about__img--c">
+        <img src="img/second3.jpg" alt="Детали интерьера">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROOMS -->
+<section class="rooms section" id="rooms">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="label">Номера</span>
+      <h2>Выберите <em>ваш</em> номер</h2>
+    </div>
+    <div class="rooms__tabs reveal">
+      <button class="tab active" data-filter="all">Все</button>
+      <button class="tab" data-filter="family">Семейные</button>
+      <button class="tab" data-filter="double">Двухместные</button>
+    </div>
+
+    <div class="rooms__grid" id="roomsGrid">
+
+      <!-- Номер 201 -->
+      <article class="room-card reveal" data-cat="family">
+        <div class="room-card__gallery" data-room="r1">
+          <div class="room-card__track">
+            <img src="img/r1_1.jpg" alt="Семейный комфорт"><img src="img/r1_2.jpg" alt=""><img src="img/r1_3.jpg" alt=""><img src="img/r1_4.jpg" alt=""><img src="img/r1_5.jpg" alt=""><img src="img/r1_6.jpg" alt=""><img src="img/r1_7.jpg" alt=""><img src="img/r1_8.jpg" alt=""><img src="img/r1_9.jpg" alt=""><img src="img/r1_10.jpg" alt=""><img src="img/r1_11.jpg" alt=""><img src="img/r1_12.jpg" alt=""><img src="img/r1_13.jpg" alt=""><img src="img/r1_14.jpg" alt="">
+          </div>
+          <button class="gallery-prev" aria-label="Предыдущее">&#8249;</button>
+          <button class="gallery-next" aria-label="Следующее">&#8250;</button>
+          <div class="room-card__badge">35 м²</div>
+          <button class="room-card__expand" data-room="r1" aria-label="Открыть галерею">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 1h5M1 1v5M15 1h-5M15 1v5M1 15h5M1 15v-5M15 15h-5M15 15v-5" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <div class="room-card__counter"><span class="cur">1</span>/<span class="tot">14</span></div>
+        </div>
+        <div class="room-card__body">
+          <div class="room-card__head">
+            <h3>Семейный комфорт</h3>
+            <span class="room-card__guests">до 4 гостей</span>
+          </div>
+          <p class="room-card__desc">Две отдельные комнаты — спальня с двуспальной кроватью и гостиная с диваном. Ванная с душевой кабиной.</p>
+          <ul class="amenities">
+            <li>Телевизор</li><li>Холодильник</li><li>Фен</li><li>Обогреватель</li><li>Письменный стол</li><li>Шкаф</li><li>Чайник с сервизом</li>
+          </ul>
+          <p class="room-card__note">По запросу: детская кроватка, стульчик для кормления, горшок</p>
+          <a href="https://wa.me/79953001063?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%BC%D1%84%D0%BE%D1%80%D1%82%2035%20%D0%BC%C2%B2" class="btn btn--gold btn--full" target="_blank" rel="noopener">Забронировать</a>
+        </div>
+      </article>
+
+      <!-- Номер 202 -->
+      <article class="room-card reveal" data-cat="family">
+        <div class="room-card__gallery" data-room="r2">
+          <div class="room-card__track">
+            <img src="img/r2_1.jpg" alt="Семейный улучшенный"><img src="img/r2_2.jpg" alt=""><img src="img/r2_3.jpg" alt=""><img src="img/r2_4.jpg" alt=""><img src="img/r2_5.jpg" alt=""><img src="img/r2_6.jpg" alt=""><img src="img/r2_7.jpg" alt=""><img src="img/r2_8.jpg" alt=""><img src="img/r2_9.jpg" alt=""><img src="img/r2_10.jpg" alt=""><img src="img/r2_11.jpg" alt=""><img src="img/r2_12.jpg" alt=""><img src="img/r2_13.jpg" alt=""><img src="img/r2_14.jpg" alt="">
+          </div>
+          <button class="gallery-prev" aria-label="Предыдущее">&#8249;</button>
+          <button class="gallery-next" aria-label="Следующее">&#8250;</button>
+          <div class="room-card__badge">30 м²</div>
+          <button class="room-card__expand" data-room="r2" aria-label="Открыть галерею">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 1h5M1 1v5M15 1h-5M15 1v5M1 15h5M1 15v-5M15 15h-5M15 15v-5" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <div class="room-card__counter"><span class="cur">1</span>/<span class="tot">14</span></div>
+        </div>
+        <div class="room-card__body">
+          <div class="room-card__head">
+            <h3>Семейный улучшенный</h3>
+            <span class="room-card__guests">до 4 гостей</span>
+          </div>
+          <p class="room-card__desc">Две комнаты с&nbsp;балкончиком — спальня с двуспальной кроватью и гостиная с диваном. Ванная с душевой кабиной.</p>
+          <ul class="amenities">
+            <li>Телевизор</li><li>Холодильник</li><li>Фен</li><li>Обогреватель</li><li>Балкон</li><li>Шкаф</li><li>Чайник с сервизом</li>
+          </ul>
+          <p class="room-card__note">По запросу: детская кроватка, стульчик для кормления, горшок</p>
+          <a href="https://wa.me/79953001063?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9%20%D1%83%D0%BB%D1%83%D1%87%D1%88%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%2030%20%D0%BC%C2%B2" class="btn btn--gold btn--full" target="_blank" rel="noopener">Забронировать</a>
+        </div>
+      </article>
+
+      <!-- Семейный стандарт -->
+      <article class="room-card reveal" data-cat="family">
+        <div class="room-card__gallery" data-room="r3">
+          <div class="room-card__track">
+            <img src="img/r1_3.jpg" alt="Семейный стандарт"><img src="img/r1_4.jpg" alt=""><img src="img/r1_5.jpg" alt=""><img src="img/r1_6.jpg" alt="">
+          </div>
+          <button class="gallery-prev" aria-label="Предыдущее">&#8249;</button>
+          <button class="gallery-next" aria-label="Следующее">&#8250;</button>
+          <div class="room-card__badge">25 м²</div>
+          <button class="room-card__expand" data-room="r3" aria-label="Открыть галерею">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 1h5M1 1v5M15 1h-5M15 1v5M1 15h5M1 15v-5M15 15h-5M15 15v-5" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <div class="room-card__counter"><span class="cur">1</span>/<span class="tot">4</span></div>
+        </div>
+        <div class="room-card__body">
+          <div class="room-card__head">
+            <h3>Семейный стандарт</h3>
+            <span class="room-card__guests">до 4 гостей</span>
+          </div>
+          <p class="room-card__desc">Уютный семейный номер со всем необходимым для комфортного отдыха всей семьи.</p>
+          <ul class="amenities">
+            <li>Телевизор</li><li>Холодильник</li><li>Фен</li><li>Шкаф</li><li>Чайник с сервизом</li>
+          </ul>
+          <a href="https://wa.me/79953001063?text=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9%20%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%2025%20%D0%BC%C2%B2" class="btn btn--gold btn--full" target="_blank" rel="noopener">Забронировать</a>
+        </div>
+      </article>
+
+      <!-- Двухместный стандарт -->
+      <article class="room-card reveal" data-cat="double">
+        <div class="room-card__gallery" data-room="r4">
+          <div class="room-card__track">
+            <img src="img/r2_3.jpg" alt="Двухместный стандарт"><img src="img/r2_4.jpg" alt=""><img src="img/r2_5.jpg" alt=""><img src="img/r2_6.jpg" alt="">
+          </div>
+          <button class="gallery-prev" aria-label="Предыдущее">&#8249;</button>
+          <button class="gallery-next" aria-label="Следующее">&#8250;</button>
+          <div class="room-card__badge">13 м²</div>
+          <button class="room-card__expand" data-room="r4" aria-label="Открыть галерею">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 1h5M1 1v5M15 1h-5M15 1v5M1 15h5M1 15v-5M15 15h-5M15 15v-5" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <div class="room-card__counter"><span class="cur">1</span>/<span class="tot">4</span></div>
+        </div>
+        <div class="room-card__body">
+          <div class="room-card__head">
+            <h3>Двухместный стандарт</h3>
+            <span class="room-card__guests">2 гостя</span>
+          </div>
+          <p class="room-card__desc">Компактный номер с двумя раздельными кроватями — удобно для деловых поездок.</p>
+          <ul class="amenities">
+            <li>Телевизор</li><li>Холодильник</li><li>Фен</li><li>Шкаф</li><li>Чайник с сервизом</li>
+          </ul>
+          <a href="https://wa.me/79953001063?text=%D0%94%D0%B2%D1%83%D1%85%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B9%20%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%2013%20%D0%BC%C2%B2" class="btn btn--gold btn--full" target="_blank" rel="noopener">Забронировать</a>
+        </div>
+      </article>
+
+      <!-- Двуспальный эконом -->
+      <article class="room-card reveal" data-cat="double">
+        <div class="room-card__gallery" data-room="r5">
+          <div class="room-card__track">
+            <img src="img/r1_9.jpg" alt="Двуспальный эконом"><img src="img/r1_10.jpg" alt=""><img src="img/r1_11.jpg" alt=""><img src="img/r1_12.jpg" alt="">
+          </div>
+          <button class="gallery-prev" aria-label="Предыдущее">&#8249;</button>
+          <button class="gallery-next" aria-label="Следующее">&#8250;</button>
+          <div class="room-card__badge">17 м²</div>
+          <button class="room-card__expand" data-room="r5" aria-label="Открыть галерею">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 1h5M1 1v5M15 1h-5M15 1v5M1 15h5M1 15v-5M15 15h-5M15 15v-5" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <div class="room-card__counter"><span class="cur">1</span>/<span class="tot">4</span></div>
+        </div>
+        <div class="room-card__body">
+          <div class="room-card__head">
+            <h3>Двуспальный эконом</h3>
+            <span class="room-card__guests">2 гостя</span>
+          </div>
+          <p class="room-card__desc">Уютный номер с двуспальной кроватью — практичный выбор для пары.</p>
+          <ul class="amenities">
+            <li>Телевизор</li><li>Холодильник</li><li>Фен</li><li>Шкаф</li><li>Чайник с сервизом</li>
+          </ul>
+          <a href="https://wa.me/79953001063?text=%D0%94%D0%B2%D1%83%D1%81%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%2017%20%D0%BC%C2%B2" class="btn btn--gold btn--full" target="_blank" rel="noopener">Забронировать</a>
+        </div>
+      </article>
+
+      <!-- Двухместный эконом -->
+      <article class="room-card reveal" data-cat="double">
+        <div class="room-card__gallery" data-room="r6">
+          <div class="room-card__track">
+            <img src="img/r2_9.jpg" alt="Двухместный эконом"><img src="img/r2_10.jpg" alt=""><img src="img/r2_11.jpg" alt=""><img src="img/r2_12.jpg" alt="">
+          </div>
+          <button class="gallery-prev" aria-label="Предыдущее">&#8249;</button>
+          <button class="gallery-next" aria-label="Следующее">&#8250;</button>
+          <div class="room-card__badge">10 м²</div>
+          <button class="room-card__expand" data-room="r6" aria-label="Открыть галерею">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 1h5M1 1v5M15 1h-5M15 1v5M1 15h5M1 15v-5M15 15h-5M15 15v-5" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <div class="room-card__counter"><span class="cur">1</span>/<span class="tot">4</span></div>
+        </div>
+        <div class="room-card__body">
+          <div class="room-card__head">
+            <h3>Двухместный эконом</h3>
+            <span class="room-card__guests">2 гостя</span>
+          </div>
+          <p class="room-card__desc">Бюджетный вариант с двумя раздельными кроватями — всё необходимое для ночлега.</p>
+          <ul class="amenities">
+            <li>Телевизор</li><li>Холодильник</li><li>Фен</li><li>Шкаф</li><li>Чайник с сервизом</li>
+          </ul>
+          <a href="https://wa.me/79953001063?text=%D0%94%D0%B2%D1%83%D1%85%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B9%20%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%2010%20%D0%BC%C2%B2" class="btn btn--gold btn--full" target="_blank" rel="noopener">Забронировать</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Галерея номера">
+  <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть">&#x2715;</button>
+  <button class="lightbox__prev" id="lightboxPrev" aria-label="Предыдущее">&#8249;</button>
+  <button class="lightbox__next" id="lightboxNext" aria-label="Следующее">&#8250;</button>
+  <div class="lightbox__wrap">
+    <img src="" alt="" id="lightboxImg">
+  </div>
+  <div class="lightbox__info" id="lightboxInfo"></div>
+</div>
+
+<!-- BREAKFAST -->
+<section class="breakfast section" id="breakfast">
+  <div class="breakfast__strip reveal">
+    <img src="img/break2.jpg" alt="">
+    <img src="img/break3.jpg" alt="">
+    <img src="img/break4.jpg" alt="">
+    <img src="img/break5.jpg" alt="">
+  </div>
+  <div class="container breakfast__inner">
+    <div class="breakfast__content reveal">
+      <span class="label">Завтраки</span>
+      <h2>Завтраки<br><em>у&nbsp;камина</em></h2>
+      <p>Начните утро в нашем историческом каминном зале — живой огонь, персональный сервис и четыре варианта меню на ваш выбор.</p>
+      <div class="breakfast__menus">
+        <div class="breakfast__menu">
+          <h4>Русский</h4>
+          <p>Блины с начинками, сметана, тосты, чай&nbsp;/ кофе, фрукты</p>
+        </div>
+        <div class="breakfast__menu">
+          <h4>Английский</h4>
+          <p>Овсяная каша, тосты, чай&nbsp;/ кофе, фрукты</p>
+        </div>
+        <div class="breakfast__menu">
+          <h4>Со сырниками</h4>
+          <p>Сырники с изюмом, сметана, тосты, чай&nbsp;/ кофе, фрукты</p>
+        </div>
+        <div class="breakfast__menu">
+          <h4>Немецкий</h4>
+          <p>Сосиски (2 шт.), яйца (2 шт.), сметана, тосты, чай&nbsp;/ кофе</p>
+        </div>
+      </div>
+    </div>
+    <div class="breakfast__hero reveal reveal--right">
+      <img src="img/break1.jpg" alt="Каминный зал">
+    </div>
+  </div>
+</section>
+
+<!-- TEA -->
+<section class="tea section" id="tea">
+  <div class="container tea__inner">
+    <div class="tea__gallery reveal">
+      <img src="img/chay1.jpg" alt="Ярославское чаепитие" class="tea__main">
+      <div class="tea__side">
+        <img src="img/chay2.jpg" alt="Самовар">
+        <img src="img/chay3.jpg" alt="Чаепитие у камина">
+      </div>
+    </div>
+    <div class="tea__text reveal reveal--right">
+      <span class="label">Традиция</span>
+      <h2>Ярославское<br><em>чаепитие</em></h2>
+      <p>Роскошный самовар, живой исторический камин и особая атмосфера русского гостеприимства. Традиция, которой уже больше ста лет.</p>
+      <div class="tea__price">
+        <span class="tea__sum">1&nbsp;500&nbsp;₽</span>
+        <span class="tea__per">за компанию</span>
+      </div>
+      <a href="https://wa.me/79953001063?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%8F%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D1%81%D0%BA%D0%BE%D0%B5%20%D1%87%D0%B0%D0%B5%D0%BF%D0%B8%D1%82%D0%B8%D0%B5" class="btn btn--gold" target="_blank" rel="noopener">Заказать чаепитие</a>
+    </div>
+  </div>
+</section>
+
+<!-- HISTORY -->
+<section class="history section" id="history">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="label">История</span>
+      <h2>Легенды<br><em>нашего дома</em></h2>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline__item reveal">
+        <div class="timeline__year">1908</div>
+        <div class="timeline__card">
+          <div class="timeline__img">
+            <img src="img/dost1.jpg" alt="Особняк 1908 года">
+          </div>
+          <div class="timeline__text">
+            <h3>Рождение особняка</h3>
+            <p>Дом построен купеческой семьёй Поповых около 1908&nbsp;года. Здание выполнено в стиле модерн с уникальными резными деревянными деталями. Первые немецкие жильцы и связи с Германией зародились ещё в те годы.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline__item reveal">
+        <div class="timeline__year">1994</div>
+        <div class="timeline__card">
+          <div class="timeline__img">
+            <img src="img/dost2.png" alt="Реставрация">
+          </div>
+          <div class="timeline__text">
+            <h3>Реставрация и возрождение</h3>
+            <p>Немецкая сторона — Ханс Райхель и Габриэла Горчка — провели масштабную реставрацию. Каминный зал воссоздан по архивным фотографиям. В мае 1994&nbsp;года открылся «Дом российско-германской дружбы».</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline__item reveal">
+        <div class="timeline__year">Сегодня</div>
+        <div class="timeline__card">
+          <div class="timeline__img">
+            <img src="img/dost3.jpg" alt="Кассель сегодня">
+          </div>
+          <div class="timeline__text">
+            <h3>Дом дружбы — бутик-отель</h3>
+            <p>Более 30&nbsp;лет — культурный центр и место встреч. В 1996&nbsp;году здесь открылся первый в России центр немецкого языка. Сегодня это бутик-отель, сохранивший исторические детали и дух дружбы народов.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GROUPS -->
+<section class="groups section" id="groups">
+  <div class="container groups__inner">
+    <div class="groups__text reveal">
+      <span class="label">Группам</span>
+      <h2>Размещение<br><em>групп</em></h2>
+      <p>Организуем комфортное размещение для туристических групп, корпоративных поездок и экскурсионных туров.</p>
+      <ul class="groups__list">
+        <li>Ранний заезд / поздний выезд — бесплатно при бронировании от 5&nbsp;ночей</li>
+        <li>Меню завтраков на выбор для групп от 10&nbsp;чел. или от 5&nbsp;ночей</li>
+        <li>Бесплатный Wi-Fi и парковка</li>
+        <li>Чаепитие у камина для всей группы</li>
+        <li>Организация экскурсий по Ярославлю</li>
+        <li>Аренда каминного зала для мероприятий</li>
+        <li>Кинопоказы и настольные игры</li>
+      </ul>
+      <div class="groups__actions">
+        <a href="https://vk.com/kassel_dom" class="btn btn--gold" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1.01-1.49-1.145-1.744-1.145-.356 0-.458.102-.458.601v1.575c0 .432-.135.693-1.27.693-1.862 0-3.925-1.127-5.38-3.236C5.01 11.47 4.5 9.576 4.5 9.12c0-.254.102-.491.601-.491h1.744c.449 0 .617.203.779.694.864 2.48 2.318 4.65 2.913 4.65.22 0 .322-.102.322-.66V11.12c-.068-1.185-.695-1.286-.695-1.71 0-.22.18-.44.467-.44h2.745c.382 0 .517.203.517.643v3.388c0 .382.169.517.271.517.22 0 .407-.135.814-.542 1.269-1.422 2.163-3.607 2.163-3.607.118-.254.338-.491.78-.491h1.744c.525 0 .643.271.525.643-.22.999-2.317 3.963-2.317 3.963-.186.305-.254.44 0 .779.186.254.78.779 1.177 1.253.729.848 1.287 1.558 1.44 2.048.17.474-.102.728-.592.728z"/></svg>
+          ВКонтакте
+        </a>
+        <a href="https://t.me/kassel_dom" class="btn btn--outline" target="_blank" rel="noopener">
+          <img src="img/tgorange.svg" alt="" width="18"> Telegram
+        </a>
+      </div>
+    </div>
+    <div class="groups__photos reveal reveal--right">
+      <img src="img/break1.jpg" alt="Каминный зал" class="groups__photo groups__photo--a">
+      <img src="img/second2.jpg" alt="Интерьер" class="groups__photo groups__photo--b">
+      <img src="img/chay1.jpg" alt="Чаепитие" class="groups__photo groups__photo--c">
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews section" id="reviews">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="label">Отзывы</span>
+      <h2>Что говорят<br><em>гости</em></h2>
+    </div>
+    <div class="reviews__grid">
+      <div class="review-card reveal">
+        <div class="review-card__top">
+          <img src="img/rev1.jpg" alt="Гость" class="review-card__avatar">
+          <div>
+            <strong>Анна</strong>
+            <span>Москва</span>
+          </div>
+        </div>
+        <p>«Замечательное место! Атмосфера старинного дома, живой камин, внимательный персонал. Обязательно вернёмся!»</p>
+        <div class="review-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-card__top">
+          <img src="img/rev2.jpeg" alt="Гость" class="review-card__avatar">
+          <div>
+            <strong>Сергей</strong>
+            <span>Санкт-Петербург</span>
+          </div>
+        </div>
+        <p>«Завтраки у камина — это что-то особенное. Провели с семьёй несколько дней и были в полном восторге от уюта и истории дома.»</p>
+        <div class="review-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-card__top">
+          <img src="img/rev3.png" alt="Гость" class="review-card__avatar">
+          <div>
+            <strong>Елена</strong>
+            <span>Ярославль</span>
+          </div>
+        </div>
+        <p>«Чаепитие из самовара у горящего камина — незабываемый опыт. Номера чистые и уютные, удобная парковка.»</p>
+        <div class="review-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-card__top">
+          <img src="img/rev4.png" alt="Гость" class="review-card__avatar">
+          <div>
+            <strong>Туристическая группа</strong>
+            <span>Ярославль</span>
+          </div>
+        </div>
+        <p>«Приезжали с группой. Организаторы всё прекрасно устроили — ранний заезд, групповые завтраки. Рекомендуем!»</p>
+        <div class="review-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq section" id="faq">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="label">FAQ</span>
+      <h2>Частые<br><em>вопросы</em></h2>
+    </div>
+    <div class="faq__list reveal">
+      <div class="faq__item">
+        <button class="faq__q">Какое время заезда и выезда?</button>
+        <div class="faq__a"><p>Стандартное время заезда — с 14:00, выезд — до 12:00. Ранний заезд и поздний выезд возможны при наличии свободного номера. Для гостей, бронирующих от 5 ночей, — бесплатно.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q">Входит ли завтрак в стоимость номера?</button>
+        <div class="faq__a"><p>Завтрак не включён в базовую стоимость, но его можно заказать отдельно. У нас четыре варианта меню на выбор — русский, английский, немецкий и со сырниками. Завтраки подаются в историческом каминном зале.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q">Есть ли парковка и насколько далеко от центра?</button>
+        <div class="faq__a"><p>Да, на территории гостиницы есть бесплатная охраняемая парковка. Мы находимся в самом центре Ярославля: 5 минут пешком до Волжской набережной, 15 минут до Советской площади.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q">Как добраться от вокзала?</button>
+        <div class="faq__a">
+          <p><strong>От главного вокзала:</strong> троллейбус №1 или маршрутка №99<br>
+          <strong>От автовокзала:</strong> троллейбус №9<br>
+          <strong>От речного вокзала:</strong> пешком около 10 минут<br>
+          <strong>Из аэропорта Туношна:</strong> рейс №183К или аэроэкспресс до главного вокзала</p>
+        </div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q">Можно ли заказать чаепитие у камина без проживания?</button>
+        <div class="faq__a"><p>Ярославское чаепитие у живого исторического камина доступно как для гостей гостиницы, так и для внешних посетителей — стоимость 1 500 ₽ за компанию. Бронирование по телефону или в мессенджерах.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="contacts section" id="contacts">
+  <div class="container contacts__inner">
+    <div class="contacts__info reveal">
+      <span class="label">Контакты</span>
+      <h2>Как нас<br><em>найти</em></h2>
+      <address>
+        <p>г.&nbsp;Ярославль,<br>ул.&nbsp;Советская&nbsp;26/10</p>
+      </address>
+      <div class="contacts__phones">
+        <a href="tel:+79953001063">+7&nbsp;(995)&nbsp;300-10-63</a>
+        <a href="tel:+74852320270">+7&nbsp;(4852)&nbsp;32-02-70</a>
+      </div>
+      <a href="mailto:kassel.dom@yandex.ru" class="contacts__email">kassel.dom@yandex.ru</a>
+      <div class="contacts__social">
+        <a href="https://vk.com/kassel_dom" class="social-link" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1.01-1.49-1.145-1.744-1.145-.356 0-.458.102-.458.601v1.575c0 .432-.135.693-1.27.693-1.862 0-3.925-1.127-5.38-3.236C5.01 11.47 4.5 9.576 4.5 9.12c0-.254.102-.491.601-.491h1.744c.449 0 .617.203.779.694.864 2.48 2.318 4.65 2.913 4.65.22 0 .322-.102.322-.66V11.12c-.068-1.185-.695-1.286-.695-1.71 0-.22.18-.44.467-.44h2.745c.382 0 .517.203.517.643v3.388c0 .382.169.517.271.517.22 0 .407-.135.814-.542 1.269-1.422 2.163-3.607 2.163-3.607.118-.254.338-.491.78-.491h1.744c.525 0 .643.271.525.643-.22.999-2.317 3.963-2.317 3.963-.186.305-.254.44 0 .779.186.254.78.779 1.177 1.253.729.848 1.287 1.558 1.44 2.048.17.474-.102.728-.592.728z"/></svg>
+          ВКонтакте
+        </a>
+        <a href="https://t.me/kassel_dom" class="social-link" target="_blank" rel="noopener">
+          <img src="img/tgorange.svg" alt="" width="22"> Telegram
+        </a>
+      </div>
+    </div>
+    <div class="contacts__map reveal reveal--right">
+      <iframe
+        title="Карта проезда к гостинице Кассель"
+        src="https://yandex.ru/map-widget/v1/?text=%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BB%D1%8C%2C%20%D1%83%D0%BB.%20%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%2026%2F10&z=16"
+        width="100%"
+        height="420"
+        frameborder="0"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__logo">
+      <img src="img/logofooter.png" alt="Гостиница Кассель">
+    </div>
+    <nav class="footer__nav">
+      <a href="#about">О нас</a>
+      <a href="#rooms">Номера</a>
+      <a href="#breakfast">Завтраки</a>
+      <a href="#history">История</a>
+      <a href="#groups">Группам</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="footer__legal">
+      <p>ИП Студеникина Наталья Викторовна</p>
+      <p>ОГРН:&nbsp;323762700004640 · ИНН:&nbsp;760206024404</p>
+      <a href="mailto:kassel.dom@yandex.ru">kassel.dom@yandex.ru</a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <p>© Гостиница «Кассель», 2026</p>
+      <a href="https://t.me/aoozh" class="footer__dev" target="_blank" rel="noopener">Сайт разработан @aoozh</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating booking button (mobile) -->
+<a href="https://t.me/kassel_dom" class="fab" target="_blank" rel="noopener" aria-label="Написать в Telegram">
+  <img src="img/tgorange.svg" alt="" width="22">
+  Забронировать
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
